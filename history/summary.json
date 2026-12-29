@@ -16,7 +16,8 @@
     "timeMonth": 0,
     "timeYear": 0,
     "dailyMinutesDown": {
-      "2026-12-28": 246,
+      "2026-12-29": 327,
+      "2026-12-28": 1440,
       "2026-12-27": 1440,
       "2026-12-26": 1440,
       "2026-12-25": 1440,
@@ -379,8 +380,7 @@
       "2026-01-02": 1440,
       "2026-01-01": 1440,
       "2025-12-31": 1440,
-      "2025-12-30": 1440,
-      "2025-12-29": 1440
+      "2025-12-30": 1440
     }
   },
   {
@@ -395,8 +395,8 @@
     "uptimeMonth": "100.00%",
     "uptimeYear": "99.97%",
     "time": 119,
-    "timeDay": 97,
-    "timeWeek": 104,
+    "timeDay": 60,
+    "timeWeek": 105,
     "timeMonth": 91,
     "timeYear": 106,
     "dailyMinutesDown": {
@@ -416,10 +416,10 @@
     "uptimeWeek": "100.00%",
     "uptimeMonth": "100.00%",
     "uptimeYear": "100.00%",
-    "time": 303,
-    "timeDay": 255,
+    "time": 302,
+    "timeDay": 186,
     "timeWeek": 255,
-    "timeMonth": 266,
+    "timeMonth": 262,
     "timeYear": 307,
     "dailyMinutesDown": {}
   },
@@ -435,9 +435,9 @@
     "uptimeMonth": "100.00%",
     "uptimeYear": "100.00%",
     "time": 472,
-    "timeDay": 419,
-    "timeWeek": 514,
-    "timeMonth": 564,
+    "timeDay": 407,
+    "timeWeek": 506,
+    "timeMonth": 561,
     "timeYear": 506,
     "dailyMinutesDown": {}
   },
@@ -447,15 +447,15 @@
     "icon": "https://icons.duckduckgo.com/ip3/www.skype.com.ico",
     "slug": "skype",
     "status": "up",
-    "uptime": "91.28%",
+    "uptime": "91.29%",
     "uptimeDay": "100.00%",
     "uptimeWeek": "100.00%",
     "uptimeMonth": "100.00%",
     "uptimeYear": "99.99%",
     "time": 246,
-    "timeDay": 202,
-    "timeWeek": 200,
-    "timeMonth": 233,
+    "timeDay": 172,
+    "timeWeek": 203,
+    "timeMonth": 230,
     "timeYear": 235,
     "dailyMinutesDown": {
       "2026-02-08": 55
